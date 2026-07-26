@@ -628,8 +628,10 @@ enableEmoji = true
 
 # Permalinks config
 [Permalinks]
+  [permalinks.page]
+    posts = "/:sections[1:]/:contentbasename"
   # posts = ":year/:month/:filename"
-  posts = ":filename"
+  # posts = ":filename"
 
 # Privacy config
 [privacy]
