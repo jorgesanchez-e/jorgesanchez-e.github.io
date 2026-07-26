@@ -1,7 +1,7 @@
 ---
 title: "Localenvironment 0"
 date: 2026-07-20T13:22:09-06:00
-draft: true
+draft: false
 translationKey: "Planning"
 tags: ["localenvironment", "homenetwork", "lab"]
 categories: ["tech", "network", "home", "DIY"]
