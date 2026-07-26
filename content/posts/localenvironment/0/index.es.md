@@ -1,5 +1,6 @@
 ---
-title: "Localenvironment 0"
+title: "Laboratorio casero con NanoBSD, APU2 y Kubernetes en Raspberry Pi - 0"
+description: "Cómo armar un home lab con firewall NanoBSD en APU2, switch PoE y nodos Raspberry Pi 5 para K8s."
 date: 2026-07-20T13:22:09-06:00
 draft: false
 translationKey: "Planning"
@@ -167,6 +168,6 @@ modelo [T0](https://www.amazon.com.mx/GeeekPi-Armario-servidores-equipos-RackMat
 
 ### Siguientes pasos
 
-Instalaciónde la imagen NanoBSD.
-Instalación de rasbian en los nodos Rasberry PI.
-Creación del cluster de Kubernetes.
+1. Instalaciónde la imagen NanoBSD.
+2. Instalación de rasbian en los nodos Rasberry PI.
+3. Creación del cluster de Kubernetes.

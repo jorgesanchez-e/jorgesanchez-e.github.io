@@ -1,5 +1,6 @@
 ---
-title: "Localenvironment 0"
+title: "Home lab with NanoBSD, APU2 and Kubernetes on Raspberry Pi - 0"
+description: "How to build a home lab with a NanoBSD firewall on APU2, a PoE switch, and Raspberry Pi 5 nodes for Kubernetes."
 date: 2026-07-20T13:22:09-06:00
 draft: false
 translationKey: "Planning"
@@ -156,7 +157,6 @@ to organize this kind of project. The mini-rack chosen for this home lab is the
 
 ### Final setup
 
-
 <video controls width="100%" playsinline>
   <source src="/videos/home-lab.mp4" type="video/mp4">
 </video>
@@ -164,6 +164,6 @@ to organize this kind of project. The mini-rack chosen for this home lab is the
 
 ### Next steps
 
-Installing the NanoBSD image.
-Installing Raspberry Pi OS on the Raspberry Pi nodes.
-Creating the Kubernetes cluster.
+1. Install the NanoBSD image.
+2. Install Raspberry Pi OS on the Raspberry Pi nodes.
+3. Create the Kubernetes cluster.

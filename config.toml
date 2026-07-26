@@ -533,7 +533,7 @@ enableEmoji = true
 
   # Site verification code config for Google/Bing/Yandex/Pinterest/Baidu
   [params.verification]
-    google = ""
+    google = "dySouMGvYpUzgURLA4viN69ocsrcD1lzgL66EGexRbs"
     bing = ""
     yandex = ""
     pinterest = ""
