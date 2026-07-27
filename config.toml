@@ -108,6 +108,45 @@ enableEmoji = true
       [languages.es.params.home.profile]
         subtitle = "Solo mis cosas personales"
 
+  # Russian (served under /ru/)
+  [languages.ru]
+    languageCode = "ru"
+    languageName = "Русский"
+    weight = 3
+    title = "Мой сайт в мире"
+    [languages.ru.menu]
+      [[languages.ru.menu.main]]
+        weight = 1
+        identifier = "posts"
+        pre = ""
+        post = ""
+        name = "Публикации"
+        url = "/posts/"
+        title = ""
+      [[languages.ru.menu.main]]
+        weight = 2
+        identifier = "tags"
+        pre = ""
+        post = ""
+        name = "Теги"
+        url = "/tags/"
+        title = ""
+      [[languages.ru.menu.main]]
+        weight = 3
+        identifier = "categories"
+        pre = ""
+        post = ""
+        name = "Категории"
+        url = "/categories/"
+        title = ""
+    [languages.ru.params]
+      title = "Работа в процессе"
+      description = "Работа в процессе"
+      [languages.ru.params.app]
+        title = "Мой крутой сайт"
+      [languages.ru.params.home.profile]
+        subtitle = "Просто мои личные заметки"
+
 [params]
   # site default theme ["auto", "light", "dark"]
   defaultTheme = "auto"
