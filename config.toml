@@ -2,8 +2,8 @@ baseURL = 'https://www.jorge-sanchez.net/'
 title = 'My site in the world'
 theme = 'LoveIt'
 
-languageCode = 'en-us'
-languageName = 'English'
+locale = 'en-us'
+label = 'English'
 hasCJKLanguage = false
 # default content language (English stays at the site root, Spanish under /es/)
 defaultContentLanguage = 'en'
@@ -26,8 +26,8 @@ enableEmoji = true
 [languages]
   # English (default, served at the site root)
   [languages.en]
-    languageCode = "en-us"
-    languageName = "English"
+    locale = "en-us"
+    label = "English"
     weight = 1
     title = "My site in the world"
     [languages.en.menu]
@@ -68,8 +68,8 @@ enableEmoji = true
 
   # Spanish (served under /es/)
   [languages.es]
-    languageCode = "es"
-    languageName = "Español"
+    locale = "es"
+    label = "Español"
     weight = 2
     title = "Mi sitio en el mundo"
     [languages.es.menu]
@@ -110,8 +110,8 @@ enableEmoji = true
 
   # Russian (served under /ru/)
   [languages.ru]
-    languageCode = "ru"
-    languageName = "Русский"
+    locale = "ru"
+    label = "Русский"
     weight = 3
     title = "Мой сайт в мире"
     [languages.ru.menu]
@@ -149,8 +149,8 @@ enableEmoji = true
 
   # Brazilian Portuguese (served under /pt-br/)
   [languages.pt-br]
-    languageCode = "pt-BR"
-    languageName = "Português (Brasil)"
+    locale = "pt-BR"
+    label = "Português (Brasil)"
     weight = 4
     title = "Meu site no mundo"
     [languages.pt-br.menu]
@@ -716,7 +716,7 @@ enableEmoji = true
   # LoveIt DELETED | 0.2.0 privacy of the Google Analytics (replaced by params.analytics.google)
   [privacy.googleAnalytics]
     # ...
-  [privacy.twitter]
+  [privacy.x]
     enableDNT = true
   [privacy.youtube]
     privacyEnhanced = true
@@ -739,4 +739,3 @@ enableEmoji = true
   page = ["HTML", "MarkDown"]
   section = ["HTML", "RSS"]
   taxonomy = ["HTML", "RSS"]
-  taxonomyTerm = ["HTML"]
