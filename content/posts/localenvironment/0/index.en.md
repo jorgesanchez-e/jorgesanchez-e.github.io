@@ -12,6 +12,8 @@ author: Jorge Sánchez
 
 ## Home lab.
 
+{{< image src="home-lab.jpg" alt="Home lab rack with four Raspberry Pi 5 boards, an APU2 and a PoE switch" caption="This is what the finished lab looks like" >}}
+
 {{< style "text-align:justify;  margin-bottom:2em;" >}}
 For some time I had been thinking about building a home lab (Kubernetes cluster) with access
 to and from the internet so I could research and practice with the technologies I care about, using

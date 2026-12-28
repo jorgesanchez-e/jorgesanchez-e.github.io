@@ -289,140 +289,12 @@ Image `/zroot/localenvironment/mfsbsd/work/cdboot/efiboot.img' complete
  done
 Installing pkgng ... done
 Installing user packages ...
-Updating FreeBSD-ports repository catalogue...
-Fetching meta.conf: 100%     168 B   0.2 kB/s    00:01
-Fetching data: 100%  9301 KiB   4.8 MB/s    00:02
-Processing entries: 100%
-FreeBSD-ports repository update completed. 38365 packages processed.
-Fetching files: 100%    28 MiB   7.3 MB/s    00:04
-Compressing files: 100%
-Updating FreeBSD-ports-kmods repository catalogue...
-Fetching meta.conf: 100%     168 B   0.2 kB/s    00:01
-Fetching data: 100%    45 KiB  45.7 kB/s    00:01
-Processing entries: 100%
-FreeBSD-ports-kmods repository update completed. 287 packages processed.
-All repositories are up to date.
-Checking integrity... done (0 conflicting)
-The following 16 package(s) will be affected (of 0 checked):
-
-New packages to be INSTALLED:
-	cpdup-FreeBSD: 1.1.0 [FreeBSD-ports]
-	dmidecode: 3.7 [FreeBSD-ports]
-	gettext-runtime: 1.0_2 [FreeBSD-ports] (required by nano)
-	indexinfo: 0.3.1_1 [FreeBSD-ports]
-	ipmitool: 1.8.19_4 [FreeBSD-ports]
-	libevent: 2.1.13_1 [FreeBSD-ports]
-	libiconv: 1.18_1 [FreeBSD-ports]
-	liblz4: 1.10.0_3,1 [FreeBSD-ports] (required by rsync, zstd)
-	nano: 9.2 [FreeBSD-ports]
-	readline: 8.3.6_1 [FreeBSD-ports]
-	rsync: 3.5.1_2 [FreeBSD-ports]
-	smartmontools: 7.5_3 [FreeBSD-ports]
-	tmux: 3.7c_1 [FreeBSD-ports]
-	utf8proc: 2.12.0 [FreeBSD-ports]
-	xxhash: 0.8.4 [FreeBSD-ports] (required by rsync)
-	zstd: 1.5.7_3 [FreeBSD-ports] (required by rsync)
-
-Number of packages to be installed: 16
-
-The process will require 29 MiB more space.
-[ 1/16] Installing cpdup-FreeBSD-1.1.0...
-[ 1/16] Extracting cpdup-FreeBSD-1.1.0: 100%
-[ 2/16] Installing dmidecode-3.7...
-[ 2/16] Extracting dmidecode-3.7: 100%
-[ 3/16] Installing indexinfo-0.3.1_1...
-[ 3/16] Extracting indexinfo-0.3.1_1: 100%
-[ 4/16] Installing gettext-runtime-1.0_2...
-[ 4/16] Extracting gettext-runtime-1.0_2: 100%
-[ 5/16] Installing libevent-2.1.13_1...
-[ 5/16] Extracting libevent-2.1.13_1: 100%
-[ 6/16] Installing libiconv-1.18_1...
-[ 6/16] Extracting libiconv-1.18_1: 100%
-[ 7/16] Installing liblz4-1.10.0_3,1...
-[ 7/16] Extracting liblz4-1.10.0_3,1: 100%
-[ 8/16] Installing nano-9.2...
-[ 8/16] Extracting nano-9.2: 100%
-[ 9/16] Installing readline-8.3.6_1...
-[ 9/16] Extracting readline-8.3.6_1: 100%
-[10/16] Installing ipmitool-1.8.19_4...
-[10/16] Extracting ipmitool-1.8.19_4: 100%
-[11/16] Installing smartmontools-7.5_3...
-[11/16] Extracting smartmontools-7.5_3: 100%
-[12/16] Installing tmux-3.7c_1...
-[12/16] Extracting tmux-3.7c_1: 100%
-[13/16] Installing utf8proc-2.12.0...
-[13/16] Extracting utf8proc-2.12.0: 100%
-[14/16] Installing xxhash-0.8.4...
-[14/16] Extracting xxhash-0.8.4: 100%
-[15/16] Installing zstd-1.5.7_3...
-[15/16] Extracting zstd-1.5.7_3: 100%
-[16/16] Installing rsync-3.5.1_2...
-[16/16] Extracting rsync-3.5.1_2: 100%
-=====
-Message from smartmontools-7.5_3:
-
---
-smartmontools has been installed
-
-To check the status of drives, use the following:
-
-	/usr/local/sbin/smartctl -a /dev/ad0	for first ATA/SATA drive
-	/usr/local/sbin/smartctl -a /dev/da0	for first SCSI drive
-	/usr/local/sbin/smartctl -a /dev/ada0	for first SATA drive
-
-To include drive health information in your daily status reports,
-add a line like the following to /etc/periodic.conf:
-	daily_status_smart_devices="/dev/ad0 /dev/da0"
-substituting the appropriate device names for your SMART-capable disks.
-
-To enable drive monitoring, you can use /usr/local/sbin/smartd.
-A sample configuration file has been installed as
-/usr/local/etc/smartd.conf.sample
-Copy this file to /usr/local/etc/smartd.conf and edit appropriately
-
-To have smartd start at boot
-	echo 'smartd_enable="YES"' >> /etc/rc.conf
-
-To enable verification of the drivedb updates, install the "security/gnupg"
-package.
-=====
-Message from rsync-3.5.1_2:
-
---
-Some scripts provided by rsync, such as rrsync,
-require Python, which is not installed by default.
-  100 %       136.8 MiB / 522.6 MiB = 0.262    16 MiB/s       0:32
+[...]
  done
 Installing roothack ... done
 Creating and compressing mfsroot ... done
-Creating image file ...1+0 records in
-1+0 records out
-1024 bytes transferred in 0.000043 secs (24078254 bytes/sec)
-Calculated size of `./mfsbsd-15.2-RELEASE-amd64.img.iiVAuNo2xv': 160694272 bytes, 44 inodes
-Extent size set to 32768
-./mfsbsd-15.2-RELEASE-amd64.img.iiVAuNo2xv: 153.2MB (313856 sectors) block size 32768, fragment size 4096
-	using 1 cylinder groups of 153.25MB, 4904 blks, 256 inodes.
-super-block backups (for fsck -b #) at:
- 64
-Populating `./mfsbsd-15.2-RELEASE-amd64.img.iiVAuNo2xv'
-Image `./mfsbsd-15.2-RELEASE-amd64.img.iiVAuNo2xv' complete
-160040+0 records in
-160040+0 records out
-163880960 bytes transferred in 0.359363 secs (456031960 bytes/sec)
-md0 created
-md0p1 added
-partcode written to md0p1
-bootcode written to md0
-md0p2 added
-16+0 records in
-16+0 records out
-2097152 bytes transferred in 0.233597 secs (8977641 bytes/sec)
-md0p3 added
-1226+0 records in
-1226+0 records out
-160694272 bytes transferred in 46.902803 secs (3426112 bytes/sec)
-
-
+Creating image file ...
+[...]
  done
 -rw-r--r--  1 root admin 163880960 Dec 27 19:11 mfsbsd-15.2-RELEASE-amd64.img
 admin@freebsd:/zroot/localenvironment/mfsbsd $
@@ -518,7 +390,46 @@ a `root` shell. From there we can look up the SSD information we need to build o
 
 {{< image src="mfsbsd-ssh.png" alt="minicom-ssh." >}}
 
-## Additional note: if the APU doesn't boot from the SD card
+## Problems I ran into
+
+### The serial console shows double letters
+
+{{< style "text-align:justify;  margin-bottom:2em;" >}}
+The first time I booted the image, minicom greeted me with this:
+{{< /style >}}
+
+```console
+ Coonnssoolleess::  iinntteerrnnaall  vviiddeeoo//kkeeyybbooaarrdd    sseerriiaall  ppoorrtt
+
+ BIIOOSS  ddrriivvee  CC::  iiss  ddiisskk00
+
+ BIIOOSS  ddrriivvee  DD::  iiss  ddiisskk11
+```
+
+{{< style "text-align:justify;  margin-bottom:2em;" >}}
+The cable and the speed were fine. The clue was in that very line which, without the repetition, reads
+`Consoles: internal video/keyboard  serial port`: FreeBSD was writing to two consoles at once, video and serial.
+Since the APU2 has no video, its firmware most likely sends that output to the serial port as well, which is why
+every letter arrived twice.
+
+The culprit? I had created `boot.config` outside the `mfsbsd/conf/` directory. Since mfsbsd couldn't find it, it
+used its template, which comes with `-D` and enables both consoles. The fix was to put it in the right place and
+rebuild the image:
+{{< /style >}}
+
+```bash
+echo "-S115200 -h" > mfsbsd/conf/boot.config
+cd mfsbsd && sudo make clean && sudo make BASE=../dist/
+```
+
+{{< style "text-align:justify;  margin-bottom:2em;" >}}
+Don't skip the `make clean`: without it, `make` considers the previous steps finished and doesn't copy the
+configuration again. After that, the new image has to be written to the SD card.
+
+If everything went well, at boot you will see only `Consoles: serial port`, with each letter appearing just once.
+{{< /style >}}
+
+### The APU doesn't boot from the SD card
 
 {{< style "text-align:justify;  margin-bottom:2em;" >}}
 If your SD card is very slow or old, the APU may not manage to read it in time and may move on to the
