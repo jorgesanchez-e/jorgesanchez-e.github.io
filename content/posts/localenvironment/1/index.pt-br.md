@@ -12,9 +12,9 @@ author: Jorge Sánchez
 ## Informações necessárias
 
 {{< style "text-align:justify;  margin-bottom:2em;" >}}
-Antes de criar nossa imagem do NanoBSD, precisamos conhecer um dado fundamental: os parâmetros C/H/S
-(Cilindro/Cabeça/Setor), que descrevem a geometria do disco que vamos utilizar. A forma mais confiável
-de obtê-los é com as ferramentas que o FreeBSD oferece para consultar as informações do hardware.
+Antes de criar nossa imagem do NanoBSD, precisamos conhecer o disco onde vamos instalá-la: seu nome, seu
+tamanho em setores e a geometria C/H/S (Cilindro/Cabeça/Setor) que ele informa. A forma mais confiável de
+obter esses dados é com as ferramentas que o FreeBSD oferece para consultar as informações do hardware.
 
 E aqui nos deparamos com um pequeno dilema: para criar a imagem do nosso APU precisamos desses dados,
 mas ainda não temos um FreeBSD rodando nele para consultá-los. Por sorte, há duas formas de resolver
