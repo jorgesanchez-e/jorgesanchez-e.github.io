@@ -12,6 +12,8 @@ author: Jorge Sánchez
 
 ## Laboratorio casero.
 
+{{< image src="home-lab.jpg" alt="Rack del laboratorio casero con cuatro Raspberry Pi 5, una APU2 y un switch PoE" caption="Así se ve el laboratorio terminado" >}}
+
 {{< style "text-align:justify;  margin-bottom:2em;" >}}
 Hace ya algún tiempo que traía en la mente construir un laboratorio casero (cluster de kubernetes) que tenga acceso 
 desde y hacia internet para poder investigar/practicar con las tecnologías de mi interés, utilizando componentes de 
