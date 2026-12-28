@@ -12,10 +12,9 @@ author: Jorge Sánchez
 ## The information we need
 
 {{< style "text-align:justify;  margin-bottom:2em;" >}}
-Before building our NanoBSD image, we need one key piece of information: the C/H/S
-(Cylinder/Head/Sector) parameters, which describe the geometry of the disk we are going to use.
-The most reliable way to get them is with the tools FreeBSD provides for querying hardware
-information.
+Before building our NanoBSD image, we need to know the disk we are going to install it on: its name, its
+size in sectors and the C/H/S (Cylinder/Head/Sector) geometry it reports. The most reliable way to get
+this data is with the tools FreeBSD provides for querying hardware information.
 
 And here we run into a small dilemma: to build the image for our APU we need that data, but we don't
 have FreeBSD running on it yet to look it up. Luckily, there are two ways around this:
