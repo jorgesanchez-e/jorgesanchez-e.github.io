@@ -1,5 +1,5 @@
 ---
-title: "Домашняя лаборатория с NanoBSD, APU2 и Kubernetes на Raspberry Pi — 1"
+title: "Домашняя лаборатория с NanoBSD, загрузка APU2 с помощью mfsbsd — 1"
 description: "Как собрать собственный образ mfsbsd и загрузить FreeBSD на APU2 с SD-карты."
 date: 2026-12-28T10:42:33-06:00
 draft: false

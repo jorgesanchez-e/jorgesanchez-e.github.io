@@ -1,5 +1,5 @@
 ---
-title: "Home lab with NanoBSD, APU2 and Kubernetes on Raspberry Pi - 1"
+title: "Home lab with NanoBSD, booting the APU2 with mfsbsd - 1"
 description: "How to build a custom mfsbsd image and boot FreeBSD on an APU2 from an SD card."
 date: 2026-12-28T10:42:33-06:00
 draft: false

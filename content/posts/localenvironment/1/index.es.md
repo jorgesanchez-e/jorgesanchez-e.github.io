@@ -1,5 +1,5 @@
 ---
-title: "Laboratorio casero con NanoBSD, APU2 y Kubernetes en Raspberry Pi - 1"
+title: "Laboratorio casero con NanoBSD, arrancando APU2 con mfsbsd - 1"
 description: "Cómo crear una imagen personalizada de mfsbsd y arrancar FreeBSD en una APU2 desde una tarjeta SD."
 date: 2026-12-28T10:42:33-06:00
 draft: false
